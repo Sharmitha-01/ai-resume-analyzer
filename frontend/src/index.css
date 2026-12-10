@@ -1,0 +1,30 @@
+body{
+  background:#f4f7fc;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.card{
+  border-radius:18px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+}
+
+.progress{
+  height:10px;
+}
+
+.badge{
+  font-size:14px;
+}
+
+.btn{
+  border-radius:10px;
+}
+
+table{
+  border-radius:15px;
+  overflow:hidden;
+}
